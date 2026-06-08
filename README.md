@@ -90,7 +90,7 @@ src/
 | **D** — Dependency Inversion | Controllers y Services reciben repositorios e interfaces por constructor. `PaymentService` depende de `IPaymentProcessor`, no de `CreditCardProcessor` |
 
 ---
-##tengo sueño mañana lo sigo
+por si algien lee tengo sueño mañana lo sigo
 ---
 
 
