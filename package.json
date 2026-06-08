@@ -1,0 +1,16 @@
+{
+  "name": "subscription-system",
+  "version": "1.0.0",
+  "description": "Sistema de Gestión de Suscripciones y Facturación Premium",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/main.ts",
+    "dev": "ts-node src/main.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  }
+}
