@@ -1,11 +1,11 @@
-# SubsManager Pro
+
 ## Sistema de Gestión de Suscripciones y Facturación Premium
 
 **Lenguaje:** TypeScript | **Arquitectura:** SOLID + Design Patterns
 
 ---
 
-## 🚀 Ejecución
+## Ejecución
 
 ```bash
 # Con ts-node instalado globalmente:
@@ -14,7 +14,7 @@ ts-node src/main.ts
 
 ---
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 src/
@@ -47,7 +47,7 @@ src/
 
 ---
 
-## 🛡️ Patrones Implementados
+## Patrones Implementados
 
 ### 1. Singleton (Creacional)
 - `AppConfig` → configuración global (moneda, IVA, versión)
@@ -90,8 +90,11 @@ src/
 | **D** — Dependency Inversion | Controllers y Services reciben repositorios e interfaces por constructor. `PaymentService` depende de `IPaymentProcessor`, no de `CreditCardProcessor` |
 
 ---
+##tengo sueño mañana lo sigo
+---
 
-## 🔄 Flujo de Pago (Observer Chain)
+
+## Flujo de Pago (Observer Chain)
 
 ```
 SubscriptionController.processPayment()
